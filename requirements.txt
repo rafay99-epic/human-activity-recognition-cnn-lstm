@@ -1,0 +1,19 @@
+# Core deep-learning stack.
+# torch/torchvision are intentionally UNPINNED so pip resolves the right wheel
+# for your platform + Python version (CUDA build on the Quadro box, CPU/MPS
+# build on a Mac).  See setup_and_run.sh for how to force a CUDA index-url.
+torch>=2.2
+torchvision>=0.17
+
+# Video decoding + array math.
+opencv-python-headless>=4.8   # headless: no GUI libs needed on a server
+numpy>=1.24
+
+# Splitting + metrics (precision/recall/f1/confusion matrix).
+scikit-learn>=1.3
+
+# Visualisation (matplotlib only, as required).
+matplotlib>=3.7
+
+# Nicer progress output (optional; code runs without it).
+tqdm>=4.66

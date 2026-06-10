@@ -1,0 +1,25 @@
+# Virtual environments (named, one per ./setup_and_run.sh --env <name>)
+.venvs/
+venv/
+.venv/
+
+# Caches & artefacts produced by the pipeline
+cache/
+checkpoints/
+plots/
+
+# Raw dataset (large — keep out of git)
+Human Activity Recognition - Video Dataset/
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Claude Code harness artifacts
+.claude/
